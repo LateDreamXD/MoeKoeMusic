@@ -331,5 +331,19 @@
   "web-api-url-preview": "Web API Endpoint Preview",
   "zi-dong-jue-ding": "Auto Decide",
   "shi-zhong-kai-qi": "Always Enable",
-  "fu-zhi": "Copy"
+  "fu-zhi": "Copy",
+  "dian-tai": "Radio",
+  "si-ren-fm": "Personal FM",
+  "tui-jian-dian-tai": "Recommended Stations",
+  "quan-bu-dian-tai": "All Stations",
+  "huan-yi-pi": "Refresh",
+  "dian-tai-deng-lu-ti-shi": "Log in to listen to Personal FM",
+  "dian-tai-zan-wu-ge-qu": "No songs in this station",
+  "gen-ju-ting-ge-xi-hao-tui-jian": "Recommended based on your taste",
+  "shou-cang-de-dian-tai": "Favorite Stations",
+  "shou-cang-dian-tai": "Favorite Station",
+  "ji-xu-shou-ting": "Continue Listening",
+  "bu-xi-huan": "Dislike",
+  "yi-biao-ji-bu-xi-huan": "Marked as disliked",
+  "cao-zuo-shi-bai": "Operation failed"
 }
