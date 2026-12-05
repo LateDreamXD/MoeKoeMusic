@@ -345,5 +345,9 @@
   "ji-xu-shou-ting": "Continue Listening",
   "bu-xi-huan": "Dislike",
   "yi-biao-ji-bu-xi-huan": "Marked as disliked",
-  "cao-zuo-shi-bai": "Operation failed"
+  "cao-zuo-shi-bai": "Operation failed",
+  "yi-bu-xi-huan": "Disliked",
+  "qu-xiao-bu-xi-huan": "Undo Dislike",
+  "yi-qu-xiao-bu-xi-huan": "Dislike removed",
+  "ji-xu-shou-ting-heng-fu": "Continue Listening Banner"
 }
